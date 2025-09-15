@@ -1,0 +1,42 @@
+[
+  {
+    "id": 1,
+    "name": "Cheese Burger",
+    "category": "Fast Food",
+    "price": 5.99,
+    "description": "Juicy beef patty with cheddar cheese, lettuce, and tomato.",
+    "image": "https://pikbest.com/png-images/cheeseburger_10673114.html"
+  },
+  {
+    "id": 2,
+    "name": "Margherita Pizza",
+    "category": "Pizza",
+    "price": 8.99,
+    "description": "Classic pizza with fresh mozzarella and basil.",
+    "image": "https://example.com/images/margherita-pizza.jpg"
+  },
+  {
+    "id": 3,
+    "name": "Caesar Salad",
+    "category": "Salads",
+    "price": 6.5,
+    "description": "Fresh romaine lettuce with Caesar dressing and croutons.",
+    "image": "https://example.com/images/caesar-salad.jpg"
+  },
+  {
+    "id": 4,
+    "name": "Spaghetti Bolognese",
+    "category": "Pasta",
+    "price": 7.99,
+    "description": "Spaghetti with a rich meat sauce and parmesan cheese.",
+    "image": "https://example.com/images/spaghetti-bolognese.jpg"
+  },
+  {
+    "id": 5,
+    "name": "Grilled Chicken Sandwich",
+    "category": "Fast Food",
+    "price": 6.99,
+    "description": "Grilled chicken breast with lettuce, tomato, and mayo.",
+    "image": "https://example.com/images/grilled-chicken-sandwich.jpg"
+  }
+]
